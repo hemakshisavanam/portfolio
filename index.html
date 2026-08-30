@@ -1,291 +1,375 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>Hemakshi Portfolio</title>
-    <meta name="keywords" content="portfolio, resume, student, technology, programming, coding,professional">
-    <meta name="author" content="Hemakshi">
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
-    <script src="main.js"></script>
-    <link rel="icon" href="images/jk logo2.png" type="image/icon type">
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="main.js">
-  </head>
-  <body>
-    <header class="header">
-      <a href="#" class="logo">HEMAKSHI <span>SAVANAM</span></a>
-      <div class="menu">
-        <i class="fa fa-bars" aria-hidden="true"></i>
-      </div>
-      <nav class="navbar">
-        <a href="#Home">Home</a>
-        <a href="#Education">Education</a>
-    <!--<a href="#Services">Services</a>
-        <a href="#Training">Trainings</a>
-        -->
-        <a href="#Contact">Contact</a>
-      </nav>
-    </header>
+<html lang="en">
 
-    <section class="home" id="Home">
-      <div class="content">
-        <h1>Hi, it's <span> Hemakshi</span></h1>
-        <h3 class="text-animation">i'm <span></span></h3>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Hemakshi Savanam — Software Engineer Intern, Full-Stack Developer and AI/ML Enthusiast." />
+  <meta name="keywords"
+    content="Hemakshi Savanam, Software Engineer, Full Stack Developer, Python, JavaScript, AI, ML, Portfolio" />
+  <meta name="author" content="Hemakshi Savanam" />
+  <meta property="og:title" content="Hemakshi Savanam | Software Engineer" />
+  <meta property="og:description" content="Software Engineer, Full-Stack Developer and AI/ML portfolio." />
+  <title>Hemakshi Savanam | Software Engineer</title>
+  <link rel="icon" href="https://raw.githubusercontent.com/hemakshisavanam/portfolio/main/images/kk%20logo.jpg"
+    type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="header" id="header">
+    <a href="#home" class="logo">H<span>S</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav class="navbar" id="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-resume" href="images/Hemakshi_Savanam_Resume.pdf" target="_blank" rel="noopener">Resume <i
+        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span></span> Open to software engineering opportunities</div>
+        <h1>Hemakshi<br /><em>Savanam</em></h1>
+        <h2>Software Engineer <span>·</span> Full-Stack Developer</h2>
         <p>
-          I am a dynamic full stack web developer and an expert in
-          problem-solving, having solved over 100+ problems on LeetCode and
-          HackerRank.My ability to adapt and find innovative solutions sets me apart in the tech community.
+          Computer Science Engineering student focused on building practical, reliable and intuitive software
+          applications. I enjoy turning requirements into working products across frontend, backend and database layers.
         </p>
-        <div class="icons">
-            <a href="https://www.linkedin.com/in/hemakshi-savanam/" target="_blank"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
-            <a href="https://github.com/hemakshisavanam" target="_blank"><i class="fab fa-github" aria-hidden="true"></i></a>
-            <!--<a href="https://www.instagram.com/_id_here/" target="_blank"><i class="fab fa-instagram" aria-hidden="true"></i></a> -->
-            <a href="mailto:savanamhema4@gmail.com" title="Send email">
-              <i class="fas fa-envelope" aria-hidden="true"></i>
-            </a>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects <i class="fa-solid fa-arrow-down"></i></a>
+          <a class="btn btn-secondary" href="images/Hemakshi_Savanam_Resume.pdf" target="_blank" rel="noopener">View
+            Resume</a>
         </div>
-        <div class="flex-btn">
-            <a href="#" class="btn hire">Hire</a>
-            <a href="images/Hemakshi_Savanam_Resume.pdf" class="btn" download>Resume</a>
+        <div class="socials">
+          <a href="https://github.com/hemakshisavanam" target="_blank" rel="noopener" aria-label="GitHub"><i
+              class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/hemakshi-savanam/" target="_blank" rel="noopener"
+            aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:savanamhema4@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
         </div>
       </div>
-      <img src="images/hema_image.jpeg" alt="">
+
+      <div class="hero-visual reveal">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="profile-frame">
+          <div class="frame-grid"></div>
+          <img src="images/image.png" alt="Hemakshi Savanam" />
+        </div>
+        <div class="floating-card card-top">
+          <span class="card-icon"><i class="fa-solid fa-brain"></i></span>
+          <div><strong>AI / ML</strong><small>Engineering</small></div>
+        </div>
+        <div class="floating-card card-bottom">
+          <span class="card-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+          <div><strong>CGPA 9.3</strong><small>B.Tech CSE · 2023–2027</small></div>
+        </div>
+      </div>
     </section>
- 
-    <section class="education" id="Education">
-      <h2 class="heading">education</h2>
-      <div class="timeline-items">
-        <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-date">2021</div>
-        <div class="timeline-content">
-          <h3>high School</h3>
-          <p>I have completed my High school from A.K&K EM HIGH SCHOOL <span>Bapatla,Andhra Pradesh</span>with a Percentage 97</p>
+
+    <section class="stats section">
+      <div class="stats-grid reveal">
+        <div><strong>9.3</strong><span>CGPA</span></div>
+        <div><strong>3</strong><span>Featured Projects</span></div>
+        <div><strong>1</strong><span>AI Internship</span></div>
+        <div><strong>4</strong><span>Certifications</span></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <span class="section-number">01</span>
+        <div>
+          <p>Get to know me</p>
+          <h2>About Me</h2>
         </div>
       </div>
-          <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-date">2023</div>
-          <div class="timeline-content">
-            <h3>Intermediate</h3>
-            <p>I have completed my Intermediate in Sri Gowthami Girls Jr College Chirala,Bapatla,Andhra Pradesh with a Percentage 99</p>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="lead">I’m a Computer Science and Engineering undergraduate with a strong analytical mindset and
+            hands-on experience building practical solutions to real-world challenges.</p>
+          <p>My work spans Artificial Intelligence, Machine Learning, full-stack web development, database management
+            and software engineering. I focus on problem-solving, learning quickly, collaborating effectively and
+            building reliable applications.</p>
+          <div class="about-tags">
+            <span>Problem Solving</span><span>Adaptability</span><span>Teamwork</span><span>Leadership</span>
           </div>
         </div>
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-date">2027</div>
-          <div class="timeline-content">
-            <h3>B.tech</h3>
-            <p>I am currently pursuing my b.tech in St.Ann's College Of Engineering And Technology <span>Bapatla,Andhra Pradesh</span>with a CGPA 8.3</p>
-      </div>
-    <!---</div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-date">2022</div>
-        <div class="timeline-content">
-          <h3>Full Stack web developer</h3>
-          <p>After completion of my b.tech, I have joined <span>Internshala</span> to Pursue my Full stack web Development </p>   
-    </div>
-    </div> -->
-    </section> -->
-
-    <!-- Services 
-     <section class="services" id="Services">
-      <h2 class="heading">services</h2>
-      <div class="box-container">
-        <div class="box">
-          <h3>Front-End developer</h3>
-          <p>As a front-end developer, I specialize in creating engaging user interfaces and interactive experiences using HTML, CSS, and JavaScript. I excel in translating design concepts into responsive and functional web applications that enhance user satisfaction and usability.</p>
-        </div>
-        <div class="box">
-          <h3>Back-end Developer</h3>
-          <p>As a back-end developer, I focus on server-side technologies and databases to ensure the smooth functioning and performance of web applications. Proficient in languages like Java, Python, and frameworks such as Node.js, I design and implement robust APIs.</p>
-        </div>
-        <div class="box">
-          <h3>Technical Trainer</h3>
-          <p>As a technical trainer, I impart comprehensive knowledge of Java and Python programming languages, emphasizing practical applications and data structures. With a passion for education, I mentor university students, equipping them with skills.</p>
-        </div>
-        <div class="box">
-          <h3>Software Developer</h3>
-          <p>As a software developer, I design, develop, and deploy custom software solutions tailored to meet specific business needs. Proficient in various programming languages and frameworks, I collaborate with cross-functional teams to deliver high-quality applications.</p>
-        </div>
-      </div>
-     </section>
-     -->
-    
-     <!-- skills -->
-     <section class="skills">
-      <div class="container" id="skill">
-        <h1 class="heading">Technical Skills</h1>
-        <div class="technical-bars">
-            
-            <li><h3><i class='bx bxl-html5'><span class="name">HTML</span></i></h3></li>
-              <span class="bar"><span class="html"></span></span>
-
-            <li><h3><i class='bx bxl-css3'><span class="name">CSS</span></i></h3></li>
-              <span class="bar"><span class="css"></span></span>
-
-            <li><h3><i class='bx bxl-javascript'><span class="name">JavaScript</span></i></h3></li>
-              <span class="bar"><span class="js"></span></span>
-
-            <li><h3><i class='bx bxl-python'><span class="name">python</span></i></h3></li>
-              <span class="bar"><span class="python"></span></span>
-
-            <li><h3><i class='bx bxl-java'><span class="name">Java</span></i></h3></li>
-              <span class="bar"><span class="java"></span></span>
-        </div>
-      </div>
-     </section>
-
-     <!-- #Trainings 
-       <section class="Trainings" id="Training">
-        <h1 class="trainerheading">Technical Trainer</h1>
-        <div class="trainermain">
-          <div class="img"><img src="images/image copy 2.png" alt=""></div>
-        <p class="img-bio">I leverage my passion for education and 2 years of technical trainer experience to equip university students across India with the skills they need to thrive.  As an expert in Java, Python, data structures, and web development, I design and deliver comprehensive training programs that emphasize practical applications. My focus on real-world scenarios ensures students not only grasp the fundamentals of these programming languages but also understand how to effectively utilize them to solve problems.</p>
-      </div>
-
-      <article class="subbody">
-        <div class="sub-training">
-          <h1 class="section-header">More About My Trainings!</h1>
-          <div class="main-content">
-            <div class="box">
-              <img src="images/Trainings/MBU_1stbatch.jpg" alt="batch1">
-              <div class="img-text">
-                <div class="content">
-                  <h2>1st Batch - Java with DSA</h2>
-                  <p>I am excited to begin my teaching journey! My initial training experience involved a 10-day course on Java and data structures for a CSE batch at MB University in Tirupati, Andhra Pradesh.</p>
-                </div>
-              </div>
-            </div>
-  
-            <div class="box">
-              <img src="images/Trainings/MBU_2nd batch.jpg" alt="batch2">
-              <div class="img-text">
-                <div class="content">
-                  <h2>Batch - 2</h2>
-                  <p>Building on my initial experience, I'm thrilled to continue my teaching journey! I had the pleasure of leading a 10-day course on Java and data structures for the 2nd batch of CSE-ALML students at MB University in Tirupati, Andhra Pradesh.</p>
-                </div>
-              </div>
-            </div>
-  
-            <div class="box">
-              <img src="images/Trainings/MBU_batch3.jpeg" alt="batch3">
-              <div class="img-text">
-                <div class="content">
-                  <h2>Batch - 3 Python DSA</h2>
-                  <p>I had the rewarding experience of equipping a 3rd group of students at MB University in Tirupati, Andhra Pradesh, with the fundamentals of Python and data structures. This time, I catered the course specifically towards non-technical students,</p>
-                </div>
-              </div>
-            </div>
-  
-            <div class="box">
-              <img src="images/Trainings/MBU_batch4.jpeg" alt="batch4">
-              <div class="img-text">
-                <div class="content">
-                  <h2>Batch - 4</h2>
-                  <p> took on the challenge of training a 4th batch at MB University in Tirupati. This time, I focused on Python and data structures for ECI students, tailoring my approach to cater to their specific needs within the engineering curriculum.</p>
-                </div>
-              </div>
-            </div>
-  
-            <div class="box">
-              <img src="images/Trainings/Anits_batch_5viag.jpg" alt="batch5">
-              <div class="img-text">
-                <div class="content">
-                  <h2>Batch - 5</h2>
-                  <p> I had the privilege of training the 5th batch of dedicated CSE boys at Anits College in Visakhapatnam, Andhra Pradesh. This time, I delved into the fundamentals of Java and data structures, empowering them with the tools to excel in their programming journey.</p>
-                </div>
-              </div>
-            </div>
-  
-            <div class="box">
-              <img src="images/Trainings/batch-6_anits-1.jpg" alt="batch6">
-              <div class="img-text">
-                <div class="content">
-                  <h2>Batch - 6</h2>
-                  <p>I had the privilege of training my 6th batch of female CSE students at Anits College in Visakhapatnam, Andhra Pradesh. This program provided a strong foundation in programming through Java and data structures, equipping them for future technical success.</p>
-                </div>
-              </div>
-            </div>
-  
-            <div class="box">
-              <img src="images/Trainings/JSPM_Pune7th.jpg" alt="batch7">
-              <div class="img-text">
-                <div class="content">
-                  <h2>Batch - 7</h2>
-                  <p>I was thrilled to lead a Python and data structures course for the 7th batch of CSE students at JSPM University in Pune, Maharashtra. This program aimed to equip these aspiring computer scientists with the essential programming tools to navigate complex data and algorithms</p>
-                </div>
-              </div>
-            </div>
-  
-  
-            <div class="box">
-              <img src="images/Trainings/DYpatil_pune8.jpg" alt="batch8">
-              <div class="img-text">
-                <div class="content">
-                  <h2>Batch - 8 </h2>
-                  <p>I led a Python and data structures course for the 8th batch of dedicated CSE students at DYPatil University in Pune, Maharashtra. This program equipped them with essential programming skills, preparing them for success in their technical careers.</p>
-                </div>
-              </div>
-            </div>
-  
-  
-            <div class="box">
-              <img src="images/Trainings/DYPATIL_pune9.jpg" alt="batch9">
-              <div class="img-text">
-                <div class="content">
-                  <h2>Batch - 9</h2>
-                  <p>9th Training at DYP Patil University in Pune, Maharashtra, delivered a comprehensive Python and data structures course to a dedicated group of CSE students </p>
-                </div>
-              </div>
-            </div>
-  
+        <div class="about-panel reveal">
+          <div class="panel-row"><span>Current focus</span><strong>Software Engineering · AI/ML</strong></div>
+          <div class="panel-row"><span>Education</span><strong>B.Tech · CSE</strong></div>
+          <div class="panel-row"><span>College</span><strong>St. Ann’s College of Engineering & Technology</strong>
           </div>
+          <div class="panel-row"><span>Location</span><strong>Andhra Pradesh, India</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="section-heading reveal">
+        <span class="section-number">02</span>
+        <div>
+          <p>Hands-on experience</p>
+          <h2>Experience</h2>
+        </div>
+      </div>
+      <article class="experience-card reveal">
+        <div class="experience-date">JUNE 2026 — JULY 2026</div>
+        <div class="experience-main">
+          <div class="experience-title">
+            <h3>Engineering Intern — AI</h3>
+            <span>TR Tech NexZen Solutions Pvt. Ltd.</span>
+          </div>
+          <p>Performed data preprocessing, feature engineering, and model experimentation using Python. Collaborated
+            with cross-functional engineering teams to follow SDLC practices, documentation standards, and deployment
+            workflows.</p>
+          <div class="chips"><span>Python</span><span>AI</span><span>Machine Learning</span><span>SDLC</span></div>
         </div>
       </article>
-      </section> 
--->
-      <section class="contact" id="Contact">
-        <h2 class="heading">Contact <span>me</span></h2>
-        <div class="form-container">
-          <form action="#" method="get">
-            <div class="inputs">
-              <input type="text" placeholder="full name" class="input">
-              <input type="email" placeholder="your email-ID" class="input">
-              <input type="number" placeholder="Your mobile N.O" class="input">
-              <input type="Text" placeholder="Your designation" class="input">
-            </div>
-            <div class="text">
-              <textarea placeholder="Your Message"></textarea>
-              <a href="#" class="btn">Send Message</a>
-            </div>
-          </form>
-        </div>
-      </section>
+    </section>
 
-        <footer class="footer">
-          <div class="icons">
-            <a href="https://www.linkedin.com/in/hemakshi-savanam/" target="_blank"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
-            <a href="https://github.com/hemakshisavanam" target="_blank"><i class="fab fa-github" aria-hidden="true"></i></a>
-            <!--<a href="https://www.instagram.com/_hemakshi_savanam/" target="_blank"><i class="fab fa-instagram" aria-hidden="true"></i></a>-->
-            <a href="mailto : savanamhema4@gmail.com" title="Send email">
-              <i class="fas fa-envelope" aria-hidden="true"></i>
-            </a>
+    <section class="section projects" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-number">02</span>
+        <div>
+          <p>Selected work</p>
+          <h2>Featured Projects</h2>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured reveal">
+          <div class="project-top"><span class="project-index">01</span><span class="project-role">Machine Learning
+              Engineer</span></div>
+          <div class="project-visual rail">
+            <div class="visual-label">STOCKTREND</div>
+            <div class="rail-line"></div>
+            <div class="rail-dot d1"></div>
+            <div class="rail-dot d2"></div>
+            <div class="rail-dot d3"></div>
           </div>
-          <nav class="navbar">
-            <a href="#Home">Home</a>
-            <a href="#Education">Education</a>
-    <!--    <a href="#Services">Services</a>
-            <a href="#Training">Trainings</a>
-          -->
-            <a href="#Contact">Contact</a>
-          </nav>
-          <div class="credit"><p><i class="fa fa-copyright" aria-hidden="true"></i> Hemakshi <span>||</span> all rights reserved July 2026</p></div>
-        </footer>
-  </body>
+          <div class="project-body">
+            <div class="project-meta">AUG 2024 — OCT 2024</div>
+            <h3>Stock Trend Prediction System</h3>
+            <h4>Machine Learning Market Analysis</h4>
+            <p>Developed a machine learning–based stock market analysis system using Python to predict trends from
+              historical data, improving prediction accuracy through feature selection and model tuning.</p>
+            <ul class="feature-list">
+              <li>Data cleaning, EDA and feature selection using Pandas and NumPy</li>
+              <li>Linear Regression and Random Forest model evaluation</li>
+              <li>Compared accuracy and error metrics for model selection</li>
+            </ul>
+            <div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Linear
+                Regression</span><span>Random Forest</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-index">02</span><span class="project-role">Machine Learning
+              Engineer</span></div>
+          <div class="project-visual nav-project">
+            <div class="map-lines"></div>
+            <div class="map-pin"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="route-node n1"></div>
+            <div class="route-node n2"></div>
+            <div class="route-node n3"></div>
+            <span class="visual-label">LOANAI</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">NOV 2024 — JAN 2025</div>
+            <h3>Smart Loan Approval Prediction System</h3>
+            <h4>AI-Driven Financial Decision Support</h4>
+            <p>Built an AI-driven loan approval prediction system using structured financial datasets to support
+              automated decision-making and improve prediction reliability.</p>
+            <ul class="feature-list">
+              <li>Logistic Regression and Random Forest models</li>
+              <li>Key financial feature analysis and interpretability</li>
+              <li>Decision-support predictions aligned with business requirements</li>
+            </ul>
+            <div class="chips"><span>Python</span><span>Machine Learning</span><span>Logistic
+                Regression</span><span>Random Forest</span></div>
+          </div>
+        </article>
+
+
+      </div>
+
+      <div class="project-note reveal">
+        <i class="fa-brands fa-github"></i>
+        <span>More repositories and code are available on my GitHub profile.</span>
+        <a href="https://github.com/hemakshisavanam" target="_blank" rel="noopener">View GitHub <i
+            class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-number">04</span>
+        <div>
+          <p>My toolkit</p>
+          <h2>Technical Skills</h2>
+        </div>
+      </div>
+      <div class="skill-groups">
+        <div class="skill-group reveal"><span>01</span>
+          <h3>Languages</h3>
+          <div class="skill-list"><b>Python</b><b>Java</b><b>JavaScript</b></div>
+        </div>
+        <div class="skill-group reveal"><span>02</span>
+          <h3>Web Technologies</h3>
+          <div class="skill-list"><b>HTML</b><b>CSS3</b><b>Bootstrap</b><b>Node.js</b></div>
+        </div>
+        <div class="skill-group reveal"><span>03</span>
+          <h3>Databases</h3>
+          <div class="skill-list"><b>MySQL</b><b>MongoDB</b></div>
+        </div>
+        <div class="skill-group reveal"><span>04</span>
+          <h3>AI / ML</h3>
+          <div class="skill-list"><b>Pandas</b><b>NumPy</b><b>Machine Learning</b></div>
+        </div>
+        <div class="skill-group reveal"><span>05</span>
+          <h3>Tools & Platforms</h3>
+          <div class="skill-list"><b>Git</b><b>GitHub</b><b>VS Code</b><b>Vercel</b><b>Netlify</b><b>AWS</b></div>
+        </div>
+        <div class="skill-group reveal"><span>06</span>
+          <h3>Core</h3>
+          <div class="skill-list"><b>DSA</b><b>OOP</b><b>SDLC</b><b>Software Engineering</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education" id="education">
+      <div class="section-heading reveal">
+        <span class="section-number">05</span>
+        <div>
+          <p>Academic background</p>
+          <h2>Education</h2>
+        </div>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-year">2023<br /><span>— 2027</span></div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content"><span class="timeline-label">B.TECH · COMPUTER SCIENCE AND ENGINEERING</span>
+            <h3>SACET, Chirala</h3>
+            <p>CGPA <strong>9.3 / 10</strong></p><small>Relevant coursework: Data Structures & Algorithms, Operating
+              Systems, Software Engineering, Object-Oriented Programming, Computer Networks, Database Systems.</small>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-year">2021<br /><span>— 2023</span></div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content"><span class="timeline-label">HIGHER SECONDARY EDUCATION</span>
+            <h3>Sri Gowthami Jr College</h3>
+            <p>Percentage <strong>97%</strong></p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-year">2020<br /><span>— 2021</span></div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content"><span class="timeline-label">SECONDARY SCHOOL CERTIFICATE</span>
+            <h3>A K & K English Medium High School</h3>
+            <p>Percentage <strong>99%</strong></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section credentials">
+      <div class="credential-grid">
+        <article class="credential-card reveal">
+          <div class="credential-icon"><i class="fa-solid fa-certificate"></i></div>
+          <div><span>Certification</span>
+            <h3>Salesforce Certified Agentforce Specialist</h3>
+          </div>
+        </article>
+        <article class="credential-card reveal">
+          <div class="credential-icon"><i class="fa-solid fa-code"></i></div>
+          <div><span>Certification</span>
+            <h3>IBM — Python 101 for DS</h3>
+          </div>
+        </article>
+        <article class="credential-card reveal">
+          <div class="credential-icon"><i class="fa-solid fa-database"></i></div>
+          <div><span>Certification</span>
+            <h3>Oracle Certified Foundation Associate</h3>
+          </div>
+        </article>
+        <article class="credential-card reveal">
+          <div class="credential-icon"><i class="fa-brands fa-python"></i></div>
+          <div><span>Certification</span>
+            <h3>CodeTantra — Python</h3>
+          </div>
+        </article>
+        <article class="credential-card scholarship reveal">
+          <div class="credential-icon"><i class="fa-solid fa-award"></i></div>
+          <div><span>Achievement · 2023–Present</span>
+            <h3>Pragati Undergraduate Scholar</h3>
+            <p>Awarded based on academic excellence, leadership potential, and overall merit at the national level.</p>
+          </div>
+        </article>
+        <article class="credential-card scholarship reveal">
+          <div class="credential-icon"><i class="fa-solid fa-people-group"></i></div>
+          <div><span>Leadership</span>
+            <h3>Department Club Coordinator — Computer Science & Engineering</h3>
+            <p>Coordinated technical and academic activities, workshops, peer-learning sessions and student engagements
+              within the department.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-box reveal">
+        <div class="contact-copy">
+          <span class="section-number">06</span>
+          <p>Let’s connect</p>
+          <h2>Have an opportunity<br />or a project in mind?</h2>
+          <a class="contact-email" href="mailto:savanamhema4@gmail.com">savanamhema4@gmail.com <i
+              class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/hemakshi-savanam/" target="_blank" rel="noopener"><i
+              class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span><i
+              class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://github.com/hemakshisavanam" target="_blank" rel="noopener"><i
+              class="fa-brands fa-github"></i><span>GitHub</span><i
+              class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="tel:+918985652904"><i class="fa-solid fa-phone"></i><span>+91 89856 52904</span><i
+              class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="images/Hemakshi_Savanam_Resume.pdf" target="_blank" rel="noopener"><i
+              class="fa-solid fa-file-arrow-down"></i><span>Resume</span><i
+              class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">H<span>S</span></a>
+    <p>© <span id="year"></span> Hemakshi Savanam. Built with HTML, CSS & JavaScript.</p>
+    <a href="#home" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
 </html>
