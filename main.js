@@ -2,6 +2,41 @@ const header = document.getElementById("header");
 const menuToggle = document.getElementById("menuToggle");
 const navbar = document.getElementById("navbar");
 const progress = document.getElementById("scrollProgress");
+const profileFrame = document.querySelector(".profile-frame");
+const profileImage = document.querySelector(".profile-frame img");
+
+if (profileImage) {
+  profileImage.setAttribute("draggable", "false");
+  profileImage.setAttribute("aria-hidden", "true");
+}
+
+if (profileFrame) {
+  profileFrame.addEventListener("contextmenu", event => event.preventDefault());
+  profileFrame.addEventListener("dragstart", event => event.preventDefault());
+  profileFrame.addEventListener("mousedown", event => {
+    if (event.button === 2) event.preventDefault();
+  });
+}
+
+document.addEventListener("keydown", event => {
+  const key = event.key.toLowerCase();
+  const modifier = event.ctrlKey || event.metaKey;
+
+  if (modifier && (key === "s" || key === "c" || key === "p" || key === "a")) {
+    event.preventDefault();
+  }
+
+  if (event.key === "PrintScreen") {
+    event.preventDefault();
+  }
+});
+
+document.addEventListener("copy", event => {
+  const selection = window.getSelection();
+  if (selection && selection.rangeCount > 0 && profileFrame && profileFrame.contains(selection.anchorNode)) {
+    event.preventDefault();
+  }
+});
 
 menuToggle?.addEventListener("click", () => {
   const open = navbar.classList.toggle("open");
